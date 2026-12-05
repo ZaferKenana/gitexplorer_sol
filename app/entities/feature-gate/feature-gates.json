@@ -1744,7 +1744,7 @@
     "testnet_activation_epoch": 957,
     "devnet_activation_epoch": 1073,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1096,
     "description": "Virtual address space related changes split off from SIMD-0219: Removing pitfalls and foot-guns from the ABI (including syscalls) and runtime."
   },
   {
@@ -1766,7 +1766,7 @@
     "testnet_activation_epoch": 958,
     "devnet_activation_epoch": 1074,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1097,
     "description": ""
   },
   {
@@ -1883,8 +1883,8 @@
     ],
     "min_jito_versions": [],
     "planned_testnet_order": null,
-    "testnet_activation_epoch": 971,
-    "devnet_activation_epoch": 1088,
+    "testnet_activation_epoch": 1097,
+    "devnet_activation_epoch": 1224,
     "comms_required": null,
     "mainnet_activation_epoch": null,
     "description": "Disable deployment of SBPFv0, SBPFv1 and SBPFv2."
@@ -1932,7 +1932,7 @@
     "testnet_activation_epoch": 977,
     "devnet_activation_epoch": 1092,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1103,
     "description": "Introduce a sol_sha512 syscall with an identical interface to sol_sha256, producing SHA-512 hashes and outputting the 64-byte result."
   },
   {
@@ -2004,7 +2004,7 @@
     "testnet_activation_epoch": 981,
     "devnet_activation_epoch": 1099,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1102,
     "description": "Serialize pointers for instruction accounts to allow direct account access without requiring parsing of the account section."
   },
   {
@@ -2108,7 +2108,7 @@
     "description": "Reduce Solana's target slot time from 400ms to 200ms in four feature-gated steps:",
     "devnet_activation_epoch": 1123,
     "key": "iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV",
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1036,
     "min_agave_versions": [
       "v4.2.0-beta.1"
     ],
@@ -2132,7 +2132,7 @@
     "description": "Reduce Solana's target slot time from 400ms to 200ms in four feature-gated steps:",
     "devnet_activation_epoch": 1128,
     "key": "iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW",
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1052,
     "min_agave_versions": [
       "v4.2.0-beta.1"
     ],
@@ -2232,7 +2232,7 @@
     "description": "The current live transaction formats, v0 and legacy, have a number of limitations that make them unsuitable for efficient ingestion, processing, and unable to support developer features that are required for today's applications.",
     "devnet_activation_epoch": 1140,
     "key": "txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL",
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1035,
     "min_agave_versions": [
       "v4.2.0-beta.0"
     ],
@@ -2284,7 +2284,7 @@
     "description": "Reduce lamports_per_byte incrementally from 6960 to 696 via five steps: 6333, 5080, 2575, 1322, and 696. This proposal supersedes SIMD-0436, providing a more granular reduction schedule.",
     "devnet_activation_epoch": 1141,
     "key": "61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81",
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1033,
     "min_agave_versions": [
       "v4.2.0-beta.1"
     ],
@@ -2304,5 +2304,317 @@
     ],
     "testnet_activation_epoch": 1026,
     "title": "SIMD-0437-2: Set lamports per byte to 5080"
+  },
+  {
+    "comms_required": null,
+    "description": "The partitioned epoch rewards process currently requires all stake accounts, including inactive stakes, to be considered when computing the lattice hash and rewards partition count. But inactive stakes do not contribute to stake weight or rewards, so they shouldn't be required.",
+    "devnet_activation_epoch": 1218,
+    "key": "RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg",
+    "mainnet_activation_epoch": 1105,
+    "min_agave_versions": [
+      "v4.4.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "2501babe"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0599-rm-inactive-stakes-from-per.md"
+    ],
+    "simds": [
+      "0599"
+    ],
+    "testnet_activation_epoch": 1081,
+    "title": "SIMD-0599: Remove inactive stakes from stake delegations"
+  },
+  {
+    "comms_required": null,
+    "description": "Reduce lamports_per_byte incrementally from 6960 to 696 via five steps: 6333, 5080, 2575, 1322, and 696. This proposal supersedes SIMD-0436, providing a more granular reduction schedule.",
+    "devnet_activation_epoch": 1222,
+    "key": "rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.3.0-rc.1"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "brooksprumo"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0437-incremental-rent-reduction.md"
+    ],
+    "simds": [
+      "0437"
+    ],
+    "testnet_activation_epoch": 1093,
+    "title": "SIMD-0437-3: Set lamports per byte to 2575"
+  },
+  {
+    "comms_required": null,
+    "description": "This SIMD proposes changing the default behavior of program upgrades to automatically resize the program data account so that its ELF region matches the length of the ELF being deployed. The total account size remains the program data metadata header plus the ELF length. If the\u2026",
+    "devnet_activation_epoch": 1223,
+    "key": "EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.4.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "buffalojoec"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0433-loader-v3-set-program-data-to-elf-length.md"
+    ],
+    "simds": [
+      "0433"
+    ],
+    "testnet_activation_epoch": 1094,
+    "title": "SIMD-0433: Loader V3 Set Program Data to ELF Length"
+  },
+  {
+    "comms_required": null,
+    "description": "This proposal aims to relax the handling of invalid fee-payers for blockhash transactions in Solana. Currently, if a transaction with an invalid fee-payer is included in a block, the entire block is rejected. This proposal suggests that instead of rejecting the entire block, the\u2026",
+    "devnet_activation_epoch": null,
+    "key": "FEEXbxUuKobtrt1qNK5pjtzbPQhsppBTrNNG74xu4mai",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "2501babe"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0290-relax-fee-payer-constraint.md"
+    ],
+    "simds": [
+      "0290"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0290: Relax block constraint requiring valid fee-payer"
+  },
+  {
+    "comms_required": null,
+    "description": "Shred validation currently allows certain shreds that seem like they should be invalid. This leads to lots of corner cases when a new client bases their behavior on what Agave implicitly allows rather than easily specified behavior. This SIMD provides the spec.",
+    "devnet_activation_epoch": null,
+    "key": "s5o4YoA9zUrw9j4v335ncdG5PpznDBsrgM6CvUGrasA",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "alexpyattaev"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0504-stricter-shred-validation.md"
+    ],
+    "simds": [
+      "0504"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0504: Stricter shred validation"
+  },
+  {
+    "comms_required": null,
+    "description": "Add a sol_big_mod_exp syscall that computes modular exponentiation over unsigned big integers:",
+    "devnet_activation_epoch": null,
+    "key": "expHkkpN92z71GU7EwB7AXCy8Mz4kzDJFpGY1dZV9A7",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "zz-sol"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0529-big-integer-modexp-syscall.md"
+    ],
+    "simds": [
+      "0529"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0529: big_integer mod_exp syscall"
+  },
+  {
+    "comms_required": null,
+    "description": "This proposal introduces support for the secp256r1 (also known as NIST P-256) elliptic curve to Solana's existing generalized curve syscalls. These syscalls will expose:",
+    "devnet_activation_epoch": null,
+    "key": "SeRjtX7Abiq5hQYbzdCny266oveDseHZh9tnrs2cdVC",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "samkim-crypto"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0565-secp256r1-syscalls.md"
+    ],
+    "simds": [
+      "0565"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0565: Enable secp256r1 syscalls"
+  },
+  {
+    "comms_required": null,
+    "description": "This proposal adds a hash validation step to native and Loader v2 to v3 program migrations and Core BPF program upgrades.",
+    "devnet_activation_epoch": null,
+    "key": "FCsQnd4V52NESBhVURWYSWBbmLFzgxEZVC2WngzHzp1u",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "buffalojoec"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0690-hash-validation-in-program-upgrades.md"
+    ],
+    "simds": [
+      "0690"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0690: Hash validation in Core BPF program migrations and upgrades"
+  },
+  {
+    "comms_required": null,
+    "description": "This proposal outlines a plan to replace the current Associated Token Account program (ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL) with a Pinocchio-based, CU-optimized implementation (p-ATA) at the same program address.",
+    "devnet_activation_epoch": null,
+    "key": "pata6uFabFDejC1U7rpmFj9s1FhmiPyWk6D51U1ksx3",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "grod220"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0567-cu-optimized-ata-program.md"
+    ],
+    "simds": [
+      "0567"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0567: CU-optimized ATA program"
+  },
+  {
+    "comms_required": null,
+    "description": "Reduce lamports_per_byte incrementally from 6960 to 696 via five steps: 6333, 5080, 2575, 1322, and 696. This proposal supersedes SIMD-0436, providing a more granular reduction schedule.",
+    "devnet_activation_epoch": null,
+    "key": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "brooksprumo"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0437-incremental-rent-reduction.md"
+    ],
+    "simds": [
+      "0437"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0437-4: Set lamports per byte to 1322"
+  },
+  {
+    "comms_required": null,
+    "description": "Replace floating-point arithmetic in consensus-critical inflation and rent calculations with deterministic integer arithmetic.",
+    "devnet_activation_epoch": null,
+    "key": "7AzqUCKQjoCKhWDDHgEYkTY8iRwWtuuxHogcmx1UJzR8",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "apfitzge"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0607-remove-runtime-float-ops.md"
+    ],
+    "simds": [
+      "0607"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0607: Remove floating point from runtime inflation"
+  },
+  {
+    "comms_required": null,
+    "description": "Reduce the inflation schedule by increasing the disinflation rate from the current -15% rate to -30%.",
+    "devnet_activation_epoch": null,
+    "key": "ddibiks7RHZR69QXYMCmk4EZNt6WckspTqEEWv6cS38",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "apfitzge"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0550-double-disinflation.md"
+    ],
+    "simds": [
+      "0550"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0550: Double disinflation rate"
   }
 ]
